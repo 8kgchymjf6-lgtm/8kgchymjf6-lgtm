@@ -4,6 +4,8 @@ I build CoreGuard, an open-source Bitcoin node monitor for macOS, and maintain s
 
 **[Explore CoreGuard](https://8kgchymjf6-lgtm.github.io/coreguard-website/)** · **[Explore stocksTUI Enhanced](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced)**
 
+I design CoreGuard to keep monitoring data on the Mac and check the node with read-only requests. For stocksTUI Enhanced, I document the release tests and the Python versions they cover.
+
 ## CoreGuard — Bitcoin node monitoring for macOS
 
 I built CoreGuard to keep an eye on my Bitcoin node without opening a separate window or switching to the terminal every time. The macOS menu bar gives me a quick view of sync progress, peer connections, and Tor status.
@@ -14,7 +16,7 @@ I built CoreGuard to keep an eye on my Bitcoin node without opening a separate w
   </a>
 </p>
 
-I designed CoreGuard to keep monitoring data on the Mac. It checks the node through read-only requests and keeps a local history for troubleshooting intermittent connection or sync problems.
+CoreGuard keeps a local history for troubleshooting intermittent connection or sync problems.
 
 [See it in action](https://8kgchymjf6-lgtm.github.io/coreguard-website/#walkthrough) · [Getting started](https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html) · [App source](https://github.com/8kgchymjf6-lgtm/coreguard) · [CoreGuard releases](https://github.com/8kgchymjf6-lgtm/coreguard/releases)
 
