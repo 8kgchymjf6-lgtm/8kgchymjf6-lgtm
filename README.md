@@ -1,7 +1,15 @@
-# Hi, I’m lakridsleif
+# Open-source tools for Bitcoin and finance
 
-I build open-source tools for finance and Bitcoin.
+I build tools for monitoring Bitcoin nodes on macOS and exploring stock market data in the terminal.
 
-- [coreguard](https://github.com/8kgchymjf6-lgtm/coreguard) — Bitcoin Core and Tor monitoring for macOS.
-- [coreguard-website](https://github.com/8kgchymjf6-lgtm/coreguard-website) — Source for the [CoreGuard website](https://8kgchymjf6-lgtm.github.io/coreguard-website/).
-- [stockstui-enhanced](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced) — An enhanced terminal interface for stock market data.
+## Featured projects
+
+### [CoreGuard](https://github.com/8kgchymjf6-lgtm/coreguard)
+
+A native, read-only macOS app for monitoring Bitcoin Core and Tor. Check node sync, peer connectivity, and Tor status from the menu bar.
+
+[Visit the CoreGuard site](https://8kgchymjf6-lgtm.github.io/coreguard-website/) · [Website source](https://github.com/8kgchymjf6-lgtm/coreguard-website)
+
+### [stocksTUI Enhanced](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced)
+
+A terminal interface for stock market data with improved sorting and clearer financial data formatting.
