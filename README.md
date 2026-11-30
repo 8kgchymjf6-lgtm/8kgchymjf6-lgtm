@@ -16,9 +16,9 @@ I built CoreGuard to keep an eye on my Bitcoin node without opening a separate w
 
 I designed CoreGuard to keep monitoring data on the Mac. It checks the node through read-only requests and keeps a local history for troubleshooting intermittent connection or sync problems.
 
-[Getting started](https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html) · [App source](https://github.com/8kgchymjf6-lgtm/coreguard) · [CoreGuard releases](https://github.com/8kgchymjf6-lgtm/coreguard/releases)
+[See it in action](https://8kgchymjf6-lgtm.github.io/coreguard-website/#walkthrough) · [Getting started](https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html) · [App source](https://github.com/8kgchymjf6-lgtm/coreguard) · [CoreGuard releases](https://github.com/8kgchymjf6-lgtm/coreguard/releases)
 
-[Website source](https://github.com/8kgchymjf6-lgtm/coreguard-website) · [Support and feedback](https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html)
+[Website source](https://github.com/8kgchymjf6-lgtm/coreguard-website) · [Support and feedback](https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html) · [Contribute](https://github.com/8kgchymjf6-lgtm/coreguard/blob/main/CONTRIBUTING.md)
 
 ## stocksTUI Enhanced — Market data in the terminal
 
