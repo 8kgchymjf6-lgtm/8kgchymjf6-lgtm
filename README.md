@@ -2,7 +2,7 @@
 
 I build CoreGuard, an open-source Bitcoin node monitor for macOS, and maintain stocksTUI Enhanced, a terminal app for exploring market data.
 
-**[Explore CoreGuard](https://8kgchymjf6-lgtm.github.io/coreguard-website/)** · **[Explore stocksTUI Enhanced](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced)**
+**[See CoreGuard in action](https://8kgchymjf6-lgtm.github.io/coreguard-website/#walkthrough)** · **[See what I improved in stocksTUI](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/README-ENHANCED.md)**
 
 I design CoreGuard to keep monitoring data on the Mac and check the node with read-only requests. For stocksTUI Enhanced, I document the release tests and the Python versions they cover.
 
