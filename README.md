@@ -1,12 +1,12 @@
-# Open-source tools for Bitcoin and finance
+# Bitcoin tools & market data
 
-I build and maintain software for two workflows: monitoring a Bitcoin node on macOS and exploring market data from the terminal.
+I build CoreGuard, an open-source Bitcoin node monitor for macOS, and maintain stocksTUI Enhanced, a terminal app for exploring market data.
 
-## CoreGuard
+**[Explore CoreGuard](https://8kgchymjf6-lgtm.github.io/coreguard-website/)** · **[Explore stocksTUI Enhanced](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced)**
 
-**Bitcoin Core and Tor monitoring for macOS.** Track sync progress, peer connectivity, and Tor status from the menu bar.
+## CoreGuard — Bitcoin node monitoring for macOS
 
-**[Explore CoreGuard](https://8kgchymjf6-lgtm.github.io/coreguard-website/)** · [Getting started](https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html) · [App source](https://github.com/8kgchymjf6-lgtm/coreguard)
+I built CoreGuard to keep an eye on my Bitcoin node without opening a separate window or switching to the terminal every time. The macOS menu bar gives me a quick view of sync progress, peer connections, and Tor status.
 
 <p align="center">
   <a href="https://8kgchymjf6-lgtm.github.io/coreguard-website/">
@@ -16,13 +16,13 @@ I build and maintain software for two workflows: monitoring a Bitcoin node on ma
 
 I designed CoreGuard to keep monitoring data on the Mac. It checks the node through read-only requests and keeps a local history for troubleshooting intermittent connection or sync problems.
 
-[CoreGuard releases](https://github.com/8kgchymjf6-lgtm/coreguard/releases) · [Website source](https://github.com/8kgchymjf6-lgtm/coreguard-website) · [Support and feedback](https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html)
+[Getting started](https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html) · [App source](https://github.com/8kgchymjf6-lgtm/coreguard) · [CoreGuard releases](https://github.com/8kgchymjf6-lgtm/coreguard/releases)
 
-## stocksTUI Enhanced
+[Website source](https://github.com/8kgchymjf6-lgtm/coreguard-website) · [Support and feedback](https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html)
 
-**Market data in the terminal.** Explore watchlists, quotes, and historical charts in an independently maintained edition of stocksTUI.
+## stocksTUI Enhanced — Market data in the terminal
 
-**[View the project](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced)** · [Documentation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/README-ENHANCED.md#documentation) · [Releases](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/releases)
+Explore watchlists, quotes, and historical charts in an independently maintained edition of stocksTUI.
 
 <p align="center">
   <a href="https://github.com/8kgchymjf6-lgtm/stockstui-enhanced">
@@ -30,4 +30,6 @@ I designed CoreGuard to keep monitoring data on the Mac. It checks the node thro
   </a>
 </p>
 
-My work on the enhanced edition focuses on clearer financial figures, more reliable watchlist and settings persistence, and handling incomplete market data. The project documents how these changes are tested. [See release validation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/VALIDATION.md).
+My work on the enhanced edition focuses on clearer financial figures, more reliable watchlist and settings persistence, and handling incomplete market data.
+
+[Documentation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/README-ENHANCED.md#documentation) · [Releases](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/releases) · [Release validation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/VALIDATION.md)
