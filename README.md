@@ -34,4 +34,4 @@ Explore watchlists, quotes, and historical charts in an independently maintained
 
 My work on the enhanced edition focuses on clearer financial figures, more reliable watchlist and settings persistence, and handling incomplete market data.
 
-[Documentation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/README-ENHANCED.md#documentation) · [Releases](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/releases) · [Release validation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/VALIDATION.md)
+[Documentation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/README-ENHANCED.md#documentation) · [Releases](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/releases) · [Release validation](https://github.com/8kgchymjf6-lgtm/stockstui-enhanced/blob/main/docs/VALIDATION.md#version-105)
